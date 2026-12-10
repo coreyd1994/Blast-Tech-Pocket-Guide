@@ -1,0 +1,1 @@
+Blast Tech Pocket Guide V1.16: Scaled Depth of Burial calculator removed. Four calculators retained: Blast Pattern, Vibration, Powder Factor and Blasthole Charge Weights. To update your GitHub Pages app, replace index.html and sw.js in your existing repository and commit. Reopen the site online to refresh the app cache.
